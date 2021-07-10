@@ -9,11 +9,12 @@ From a workflow perspective, the best path for creation is as follows:
    - `-a` is the 'archive' command, which does recursive saves that I don't fully understand but should maintain lots of history
    - `-P` is the partial command, which will allow partial file transfers, making subsequent rsyncs quicker.
    - `source/` with a trailing backslash will sync everything within a directory, but not the directory itself. dropping the trailing backslash will sync the source directory folder itself into the destination directory as well.
-3. after copying the file into the appropriate local repository location, ~/devurbit/hooniversity/* follow the typical git commands
+   - `source/filename.*` will sync just a copy of the named file.
+   - additional command parameters can be found here: https://www.computerhope.com/unix/rsync.htm
+3. After copying the file into the appropriate local repository location, ~/devurbit/hooniversity/* follow the typical git commands
    - `git status` to ensure files have been added into the repo
    - `git add .` to add any changed files into the git system
    - `git commit -m "<add commit comments here>"` to commit and provide comments to code changes
    - `git push` to push the github.com/thelifeandtimems/hooniversity repo
 
 By following this process, files can be worked on in a fluid manner and not overly administrated, but can also be easily tracked in github and pulled to other ships as (/if) needed.
-
