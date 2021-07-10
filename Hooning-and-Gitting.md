@@ -9,5 +9,5 @@ From a workflow perspective, the best path for creation is as follows:
    - `-a` is the 'archive' command, which does recursive saves that I don't fully understand but should maintain lots of history
    - `-P` is the partial command, which will allow partial file transfers, making subsequent rsyncs quicker.
    - `source/` with a trailing backslash will sync everything within a directory, but not the directory itself. dropping the trailing backslash will sync the source directory folder itself into the destination directory as well.
-3. 
+3. after copying the file into the appropriate github repo location, 
 
